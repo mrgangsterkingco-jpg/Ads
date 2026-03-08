@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ============================================================ -->
+<!-- ফাইল: app/src/main/res/layout/activity_main.xml -->
+<!-- মূল স্ক্রিনের ডিজাইন -->
+<!-- ============================================================ -->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1A1A2E"
+    android:padding="20dp"
+    android:gravity="center">
+
+    <!-- অ্যাপের নাম -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="AdQuest"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:textColor="#E94560"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- ট্যাগলাইন -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="বিজ্ঞাপন দেখো, কয়েন আয় করো!"
+        android:textSize="14sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- কয়েন দেখানোর বক্স -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#16213E"
+        android:padding="20dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        android:layout_marginBottom="40dp">
+
+        <TextView
+            android:id="@+id/tv_coins"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="💰 কয়েন: 0"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:textColor="#FFD700"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="প্রতিটি বিজ্ঞাপন = ১ কয়েন"
+            android:textSize="12sp"
+            android:textColor="#AAAAAA"
+            android:layout_marginTop="4dp"/>
+    </LinearLayout>
+
+    <!-- Rewarded Ad বাটন -->
+    <Button
+        android:id="@+id/btn_rewarded_ad"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="🎥 Rewarded Ad দেখো (+১ কয়েন)"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#E94560"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Interstitial Ad বাটন -->
+    <Button
+        android:id="@+id/btn_interstitial_ad"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="📺 Interstitial Ad দেখো (+১ কয়েন)"
+        android:textSize="16sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#0F3460"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- বিভাজক রেখা -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#333333"
+        android:layout_marginBottom="40dp"/>
+
+    <!-- Chat বাটন -->
+    <Button
+        android:id="@+id/btn_chat"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="💬 চ্যাট করো (1000 কয়েন দরকার)"
+        android:textSize="15sp"
+        android:textColor="#FFFFFF"
+        android:backgroundTint="#4CAF50"
+        android:enabled="false"/>
+
+    <!-- নিচে তথ্য -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="চ্যাট করতে ১০০০ কয়েন আয় করো"
+        android:textSize="12sp"
+        android:textColor="#AAAAAA"
+        android:layout_marginTop="10dp"/>
+
+</LinearLayout>

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ============================================================ -->
+<!-- ফাইল: app/src/main/res/layout/activity_chat.xml -->
+<!-- চ্যাট স্ক্রিনের ডিজাইন -->
+<!-- ============================================================ -->
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#1A1A2E">
+
+    <!-- টপ বার -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:background="#16213E"
+        android:gravity="center_vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="🤖 AdQuest AI চ্যাট"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="#E94560"/>
+    </LinearLayout>
+
+    <!-- চ্যাট মেসেজ দেখানোর জায়গা -->
+    <ScrollView
+        android:id="@+id/scroll_view"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tv_chat"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textColor="#FFFFFF"
+            android:textSize="15sp"
+            android:lineSpacingExtra="4dp"/>
+    </ScrollView>
+
+    <!-- নিচে মেসেজ লেখার জায়গা -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="#16213E"
+        android:padding="12dp"
+        android:orientation="horizontal">
+
+        <EditText
+            android:id="@+id/et_message"
+            android:layout_width="0dp"
+            android:layout_height="48dp"
+            android:layout_weight="1"
+            android:hint="এখানে লিখুন..."
+            android:hintTextColor="#888888"
+            android:textColor="#FFFFFF"
+            android:background="#2A2A4A"
+            android:padding="12dp"
+            android:inputType="textMultiLine"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btn_send"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:text="পাঠাও"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#E94560"/>
+    </LinearLayout>
+
+</LinearLayout>

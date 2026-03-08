@@ -1,0 +1,53 @@
+// ============================================================
+// ফাইল: app/build.gradle (APP LEVEL)
+// এখানে Unity Ads এর dependency যোগ করা হয়েছে
+// ============================================================
+
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.adquest.app'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.adquest.app"
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+
+    buildFeatures {
+        viewBinding true
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0'
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+
+    // ✅ Unity Ads SDK - বিজ্ঞাপনের জন্য
+    implementation 'com.unity3d.ads:unity-ads:4.9.2'
+
+    // ✅ Gemini AI - চ্যাটের জন্য
+    implementation 'com.google.ai.client.generativeai:generativeai:0.7.0'
+
+    // ✅ Coroutines - Gemini এর async কাজের জন্য
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3'
+    implementation 'androidx.lifecycle:lifecycle-runtime-ktx:2.7.0'
+}

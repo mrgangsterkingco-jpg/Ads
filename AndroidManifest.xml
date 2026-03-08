@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- ============================================================ -->
+<!-- ফাইল: app/src/main/AndroidManifest.xml -->
+<!-- অ্যাপের পরিচয়পত্র - সব Activity এখানে register করতে হয় -->
+<!-- ============================================================ -->
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- ইন্টারনেট permission - বিজ্ঞাপন ও চ্যাটের জন্য দরকার -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="AdQuest"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AdQuest">
+
+        <!-- প্রথম যে স্ক্রিন খুলবে -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- চ্যাট স্ক্রিন -->
+        <activity android:name=".ChatActivity" android:exported="false"/>
+
+    </application>
+
+</manifest>
